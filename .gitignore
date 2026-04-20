@@ -1,0 +1,41 @@
+# Environment
+.env
+.env.local
+
+# Secrets
+credentials.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# Generated output (no subir videos a git)
+outputs/*.mp4
+outputs/*.mov
+temp/
+
+# DB local
+data/app.db
+
+# Logs
+logs/*.log
+
+# Claude Code
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/
