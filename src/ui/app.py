@@ -22,7 +22,7 @@ from src.db.init_db import init_db
 from src.db.models import Generation, Product, Account
 
 st.set_page_config(
-    page_title="TikTok Video Gen",
+    page_title="Tiktok Shop Gen",
     page_icon="🎬",
     layout="wide",
     initial_sidebar_state="expanded",
@@ -46,7 +46,7 @@ REQUIRED_KEYS = {
 
 missing = [label for key, label in REQUIRED_KEYS.items() if not os.getenv(key)]
 
-st.title("TikTok Shop — Video Generator")
+st.title("Tiktok Shop Gen")
 
 if missing:
     st.warning(
